@@ -15,13 +15,15 @@ export interface LocalDbState {
 }
 
 export const DEMO_USER_ID = "usr_demo_001";
+export const DEMO_USER_EMAIL = "meliafransiska9406@gmail.com";
+export const LEGACY_DEMO_USER_EMAIL = "nadia.putri@mahasiswa.ac.id";
 
 export const INITIAL_MOCK_DB: LocalDbState = {
   users: [
     {
       user_id: DEMO_USER_ID,
       nama: "Melia Fransiska Sung",
-      email: "nadia.putri@mahasiswa.ac.id",
+      email: DEMO_USER_EMAIL,
       password: "uangku123",
       lokasi: "Mahasiswa · Yogyakarta",
       uang_saku_awal: 200000,

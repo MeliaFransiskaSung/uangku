@@ -1,7 +1,9 @@
 import { getTodayISO } from "@/lib/format";
 import {
+  DEMO_USER_EMAIL,
   DEMO_USER_ID,
   INITIAL_MOCK_DB,
+  LEGACY_DEMO_USER_EMAIL,
   LocalDbState,
 } from "@/services/mockData";
 import {
@@ -87,9 +89,15 @@ function readLocalDb(): LocalDbState {
     const db = JSON.parse(raw) as LocalDbState;
     let changed = false;
     for (const user of db.users) {
-      if (user.user_id === DEMO_USER_ID && user.nama === "Nadia Putri") {
-        user.nama = "Melia Fransiska Sung";
-        changed = true;
+      if (user.user_id === DEMO_USER_ID) {
+        if (user.nama === "Nadia Putri") {
+          user.nama = "Melia Fransiska Sung";
+          changed = true;
+        }
+        if (user.email === LEGACY_DEMO_USER_EMAIL) {
+          user.email = DEMO_USER_EMAIL;
+          changed = true;
+        }
       }
     }
     if (changed) {

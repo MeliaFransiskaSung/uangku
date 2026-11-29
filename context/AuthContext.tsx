@@ -8,6 +8,11 @@ import React, {
   useSyncExternalStore,
 } from "react";
 import { User } from "@/types";
+import {
+  DEMO_USER_EMAIL,
+  DEMO_USER_ID,
+  LEGACY_DEMO_USER_EMAIL,
+} from "@/services/mockData";
 
 interface AuthContextValue {
   user: User | null;
@@ -40,8 +45,16 @@ function getAuthSnapshot(): string | null {
   if (!raw) return null;
   try {
     const user = JSON.parse(raw) as User;
-    if (user.nama === "Nadia Putri") {
-      user.nama = "Melia Fransiska Sung";
+    if (
+      user.user_id === DEMO_USER_ID &&
+      (user.nama === "Nadia Putri" || user.email === LEGACY_DEMO_USER_EMAIL)
+    ) {
+      if (user.nama === "Nadia Putri") {
+        user.nama = "Melia Fransiska Sung";
+      }
+      if (user.email === LEGACY_DEMO_USER_EMAIL) {
+        user.email = DEMO_USER_EMAIL;
+      }
       const updated = JSON.stringify(user);
       if (window.localStorage.getItem(AUTH_STORAGE_KEY)) {
         window.localStorage.setItem(AUTH_STORAGE_KEY, updated);

@@ -6,12 +6,13 @@ import { useRouter } from "next/navigation";
 import { Eye, EyeOff, Lock, Mail, Sparkles } from "lucide-react";
 import { api } from "@/services/api";
 import { useAuth } from "@/context/AuthContext";
+import { DEMO_USER_EMAIL } from "@/services/mockData";
 
 export default function LoginPage() {
   const router = useRouter();
   const { setSessionUser } = useAuth();
 
-  const [email, setEmail] = useState("nadia.putri@mahasiswa.ac.id");
+  const [email, setEmail] = useState(DEMO_USER_EMAIL);
   const [password, setPassword] = useState("uangku123");
   const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);

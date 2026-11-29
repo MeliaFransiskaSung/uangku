@@ -821,7 +821,7 @@ function seedDummyData() {
   userSheet.appendRow([
     demoUserId,
     "Melia Fransiska Sung",
-    "nadia.putri@mahasiswa.ac.id",
+    "meliafransiska9406@gmail.com",
     "uangku123",
     "Mahasiswa · Yogyakarta",
     200000,
