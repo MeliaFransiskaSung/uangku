@@ -1,5 +1,9 @@
 import { getTodayISO } from "@/lib/format";
-import { INITIAL_MOCK_DB, LocalDbState } from "@/services/mockData";
+import {
+  DEMO_USER_ID,
+  INITIAL_MOCK_DB,
+  LocalDbState,
+} from "@/services/mockData";
 import {
   ApiResponse,
   AppNotification,
