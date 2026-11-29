@@ -75,7 +75,7 @@ export default function TambahSetoranPage() {
   }
 
   return (
-    <div className="min-h-screen -mb-24 bg-white px-5 pt-6 pb-8 flex flex-col justify-between">
+    <div className="min-h-screen -mb-24 flex flex-col justify-between bg-white px-5 pt-6 pb-8 lg:mx-auto lg:mb-0 lg:max-w-xl lg:px-8 lg:pt-8">
       <div>
         <header className="flex items-center justify-between mb-6">
           <button

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { AuthProvider } from "@/context/AuthContext";
+import AppShell from "@/components/AppShell";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta",
@@ -31,9 +32,9 @@ export default function RootLayout({
     <html lang="id" className={`${plusJakartaSans.variable} h-full`}>
       <body className="min-h-full bg-[#F8F9FA] text-gray-900">
         <AuthProvider>
-          <div className="max-w-[430px] mx-auto min-h-screen bg-white shadow-xl relative pb-24">
+          <AppShell>
             {children}
-          </div>
+          </AppShell>
         </AuthProvider>
       </body>
     </html>

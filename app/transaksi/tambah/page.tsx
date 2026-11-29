@@ -120,7 +120,7 @@ export default function TambahTransaksiPage() {
   }
 
   return (
-    <div className="min-h-screen -mb-24 bg-white px-5 pt-6 pb-10">
+    <div className="min-h-screen -mb-24 bg-white px-5 pt-6 pb-10 lg:mb-0 lg:px-8 lg:pt-8">
       {/* Top Bar */}
       <header className="flex items-center justify-between mb-5">
         <button

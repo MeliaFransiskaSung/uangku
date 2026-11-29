@@ -62,7 +62,7 @@ export default function WarungMurahPage() {
   }
 
   return (
-    <div className="min-h-screen -mb-24 bg-[#F8F9FA]/60 px-5 pt-6 pb-8">
+    <div className="min-h-screen -mb-24 bg-[#F8F9FA]/60 px-5 pt-6 pb-8 lg:mb-0 lg:px-8 lg:pt-8">
       {/* Header */}
       <header className="flex items-center justify-between mb-4">
         <button

@@ -58,7 +58,7 @@ export default function TabunganPage() {
   const strokeDashoffset = circumference - (pct / 100) * circumference;
 
   return (
-    <div className="min-h-screen -mb-24 bg-[#F8F9FA]/60 px-5 pt-6 pb-8 flex flex-col justify-between">
+    <div className="min-h-screen -mb-24 flex flex-col justify-between bg-[#F8F9FA]/60 px-5 pt-6 pb-8 lg:mb-0 lg:px-8 lg:pt-8">
       <div>
         {/* Header */}
         <header className="flex items-center justify-between mb-5">

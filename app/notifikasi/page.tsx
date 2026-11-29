@@ -61,7 +61,7 @@ export default function NotifikasiPage() {
   }
 
   return (
-    <div className="min-h-screen -mb-24 bg-white px-5 pt-6 pb-8">
+    <div className="min-h-screen -mb-24 bg-white px-5 pt-6 pb-8 lg:mb-0 lg:px-8 lg:pt-8">
       <header className="flex items-center justify-between mb-6">
         <button
           type="button"

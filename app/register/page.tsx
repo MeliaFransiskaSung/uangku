@@ -38,7 +38,7 @@ export default function RegisterPage() {
   };
 
   return (
-    <main className="min-h-screen -mb-24 bg-white px-6 py-8 flex flex-col justify-between">
+    <main className="min-h-screen -mb-24 flex flex-col justify-between bg-white px-6 py-8 lg:mx-auto lg:mb-0 lg:max-w-lg lg:justify-center lg:px-10 lg:py-12">
       <div>
         <Link
           href="/login"

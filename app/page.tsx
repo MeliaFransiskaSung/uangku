@@ -16,7 +16,7 @@ export default function SplashPage() {
   }, [router]);
 
   return (
-    <main className="min-h-screen -mb-24 bg-[#DCFCE7] flex flex-col justify-between px-7 py-12 relative overflow-hidden">
+    <main className="relative min-h-screen -mb-24 flex flex-col justify-between overflow-hidden bg-[#DCFCE7] px-7 py-12 lg:mx-auto lg:mb-0 lg:max-w-2xl lg:px-12 lg:py-16">
       {/* Dekorasi lingkaran lembut */}
       <div className="absolute -top-14 -right-14 w-48 h-48 rounded-full bg-[#A7F3D0]/60 blur-xl pointer-events-none" />
       <div className="absolute -bottom-20 -left-16 w-56 h-56 rounded-full bg-[#86EFAC]/50 blur-xl pointer-events-none" />
